@@ -1074,5 +1074,21 @@
   "nav_idrot": {
     "en": "Idrot",
     "es": "Idrot"
+  },
+  "etz_site": {
+    "en": "Tree of Life",
+    "es": "Árbol de la Vida"
+  },
+  "etz_see_sefirah": {
+    "en": "{label} on {site}: its names, sources and drawings",
+    "es": "{label} en {site}: sus nombres, fuentes y dibujos"
+  },
+  "tree_letters_kircher": {
+    "en": "Kircher's letter",
+    "es": "letra según Kircher"
+  },
+  "tree_letters_note": {
+    "en": "The Hebrew letters on the paths are Kircher's (1652), not the Zohar's; each opens its page on",
+    "es": "Las letras hebreas de los senderos son las de Kircher (1652), no las del Zohar; cada una abre su página en"
   }
 }

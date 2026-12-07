@@ -142,6 +142,10 @@ a.bar-row:hover{text-decoration:none}a.bar-row:hover .bar-label{color:var(--gold
 .tree-figure{margin:0;max-width:560px}
 .tree-svg{width:100%;height:auto;display:block}
 .tree-node:hover circle{stroke:var(--gold)}
+.tree-letter text{paint-order:stroke;stroke:var(--ground);stroke-width:6px;stroke-linejoin:round}
+.tree-letter:hover text,.tree-letter:focus-visible text{fill:var(--gold)}
+.tree-letter:focus{outline:none}
+.etz-link{margin:8px 0 0;font-size:15px}
 .tree-node:hover{text-decoration:none}
 .tree-figure figcaption{font-size:14px;margin-top:12px}
 .tree-heb{paint-order:stroke;stroke:var(--ground);stroke-width:5px;stroke-linejoin:round}

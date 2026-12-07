@@ -10,6 +10,16 @@
     <line x1="{{ a.x }}" y1="{{ a.y }}" x2="{{ b.x }}" y2="{{ b.y }}"/>
   {%- endfor %}
   </g>
+  {#- Kircher's letters on the paths, each a link to its page on the companion Tree of Life site #}
+  <g class="tree-letters">
+  {%- for l in letters %}
+  <a href="{{ l.url }}" class="tree-letter" target="_blank" rel="noopener">
+    <title>{{ l.name }} · {{ t('node_' ~ l.a.id) }}–{{ t('node_' ~ l.b.id) }} ({{ t('tree_letters_kircher') }}) ↗</title>
+    <line x1="{{ l.a.x }}" y1="{{ l.a.y }}" x2="{{ l.b.x }}" y2="{{ l.b.y }}" stroke="transparent" stroke-width="20"/>
+    <text x="{{ l.x }}" y="{{ l.y + 6 }}" text-anchor="middle" font-size="18" style="font-family:var(--heb-font)" fill="var(--muted)" direction="rtl" lang="he">{{ l.he }}</text>
+  </a>
+  {%- endfor %}
+  </g>
   <a href="{{ lang_url('node', nid=ein_sof.id) }}" class="tree-node tree-ein-sof">
     <title>{{ t('node_ein_sof') }}</title>
     <text x="{{ ein_sof.x }}" y="{{ ein_sof.y }}" text-anchor="middle" font-size="15" fill="var(--muted)">{{ t('node_ein_sof') }} · <tspan lang="he" style="font-family:var(--heb-font)" fill="var(--gold)" direction="rtl">{{ ein_sof.ar }}</tspan></text>

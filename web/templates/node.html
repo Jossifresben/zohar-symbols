@@ -9,6 +9,9 @@
   <div class="sym-chips"><span class="chip">{{ t('pillar_' ~ n.pillar) }}</span></div>
   {%- endif %}
   <p class="intro">{{ t('node_intro_' ~ n.node) }}</p>
+  {%- if n.etz_url %}
+  <p class="etz-link"><a href="{{ n.etz_url }}" target="_blank" rel="noopener">{{ t('etz_see_sefirah', label=n.label, site=t('etz_site')) }} ↗</a></p>
+  {%- endif %}
 </section>
 <section class="grid node-symbols">
 {%- for k in kinds %}

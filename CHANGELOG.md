@@ -1,6 +1,7 @@
 # Changelog
 
-## unreleased
+## release 0.1.2 — 2026-12-07 (zohar.digital)
+- Links to the companion site Tree of Life · Árbol de la Vida (https://etzhachaim.netlify.app, DOI 10.5281/zenodo.24899326): each sefirah page links to its page there, in the reader's language; on the Tree, Kircher's 22 Hebrew letters sit on the paths and each opens its letter page. The caption says the letters are Kircher's (1652), not the Zohar's.
 - The Idra Zuta (III 287b–296b) is complete: all 141 passages translated into English and Spanish and 138 interpreted (the three shorter than 12 words are not), by Claude Fable 5.1 (prompts t3, i2). $14.72 (translations $9.87, interpretations $4.85). Totals now 778 translated passages (1,556 texts) and 774 interpreted.
 - Idrot page: the two Assemblies, their images and their translated passages.
 
