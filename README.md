@@ -11,8 +11,8 @@ A computed dictionary of the Zohar's symbols (*kinnuyim*), for curious readers. 
 - **Symbols** — 139 symbols, each with its counts, its partners (co-occurrence and PMI), its states and the passages where it is strongest.
 - **Sefirot and the Tree** — the symbols grouped by the sefirah they point to; the Tree diagram is orientation only (a post-Zoharic drawing, Kircher's layout).
 - **Read** — the whole main body, 15,909 passages in Mantua pagination, folio by folio. Every passage page has a **Keys** panel: every image in reading order, the sefirah it usually stands for, and the source of that assignment (Cordovero, *Pardes Rimonim* gate 23; Gikatilla, *Sha'arei Orah*; or this project's reading of Zohar usage, labelled as such).
-- **Translations** — 678 surfaced passages translated into English and Spanish (1,356 texts) by Claude Fable 5.1, attributed on the page and not reviewed by specialists; every translation has a "report a problem" link.
-- **What this passage means** — a short plain-language interpretation under 677 of those translations, by the same model, labelled as inferred: not a traditional commentary, not reviewed by specialists.
+- **Translations** — 778 passages translated into English and Spanish (1,556 texts): the strongest passages of each symbol and the whole Idra Zuta, by Claude Fable 5.1, attributed on the page and not reviewed by specialists; every translation has a "report a problem" link.
+- **What this passage means** — a short plain-language interpretation under 774 of those translations, by the same model, labelled as inferred: not a traditional commentary, not reviewed by specialists.
 - **Scholars** — method, strata, strongest pairs, exports (CSV/JSON API under `/api/`), citation formats.
 
 ## Model use and provenance

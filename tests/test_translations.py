@@ -45,4 +45,4 @@ def test_committed_file_matches_current_passages():
     con = sqlite3.connect(db)
     passages = [{"id": i, "text_ar": t} for i, t in con.execute("select id, text_ar from passage")]
     rows, stats = tr.load(f, root / "data" / "translation_overrides.tsv", passages)
-    assert stats["translations"] == 1356 and stats["translations stale (source changed)"] == 0
+    assert stats["translations"] == 1556 and stats["translations stale (source changed)"] == 0  # 678 surfaced + the rest of the Idra Zuta, EN+ES

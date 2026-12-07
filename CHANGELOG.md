@@ -1,5 +1,9 @@
 # Changelog
 
+## unreleased
+- The Idra Zuta (III 287b–296b) is complete: all 141 passages translated into English and Spanish and 138 interpreted (the three shorter than 12 words are not), by Claude Fable 5.1 (prompts t3, i2). $14.72 (translations $9.87, interpretations $4.85). Totals now 778 translated passages (1,556 texts) and 774 interpreted.
+- Idrot page: the two Assemblies, their images and their translated passages.
+
 ## release 0.1.1 — 2026-10-12 (zohar.digital)
 - Interpretations: "What this passage means" / "Qué significa este pasaje" under the translation of 677 passages, EN and ES, by Claude Fable 5.1 (prompt i2), labelled as inferred, not a traditional commentary and not reviewed; same provenance, staleness check, overrides (`data/interpretation_overrides.tsv`) and report link as the translations. $33.84 including the pilot. One Idra Rabba passage (III 128a) was refused and has none.
 - Interpretations also on symbol-page passage cards (collapsed); Scholars card on how translations and interpretations are made; repository and DOI linked on Scholars.
